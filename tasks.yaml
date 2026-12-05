@@ -17,7 +17,7 @@ variables:
     default: ""
   - name: CONFIG_FILE
     description: "Path to the zarf config file"
-    default: "zarf-config.toml"
+    default: "uds-dev.yaml"
 
   # For fetching kubeconfig from a remote MinIO endpoint (work-machine side)
   - name: MINIO_REMOTE_ENDPOINT
